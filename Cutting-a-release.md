@@ -1,4 +1,18 @@
 ```bash
+# Set the new version string
+${EDITOR} sentry2csv/__init__.py
+
+# Update the CHANGELOG
+${EDITOR} README.md
+
+# Commit and tag things
+VERSION=vTHE.VERS.ION.STRING
+git add sentry2csv/__init__.py README.md
+git commit -m ${VERSION}
+git tag -a ${VERSION} -m ${VERSION}
+git push
+git push --tags
+
 # Install Twine
 pip install twine
 
