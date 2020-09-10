@@ -3,7 +3,7 @@
 ${EDITOR} sentry2csv/__init__.py
 
 # Update the CHANGELOG
-${EDITOR} README.md
+${EDITOR} CHANGELOG.md
 
 # Commit and tag things
 VERSION=vTHE.VERS.ION.STRING
