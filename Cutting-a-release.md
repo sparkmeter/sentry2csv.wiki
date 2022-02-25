@@ -7,7 +7,7 @@ ${EDITOR} CHANGELOG.md
 
 # Commit and tag things
 VERSION=vTHE.VERS.ION.STRING
-git add sentry2csv/__init__.py README.md
+git add sentry2csv/__init__.py CHANGELOG.md
 git commit -m ${VERSION}
 git tag -a ${VERSION} -m ${VERSION}
 git push
